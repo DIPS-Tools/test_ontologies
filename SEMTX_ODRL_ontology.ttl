@@ -1,0 +1,70 @@
+@prefix dpv: <https://w3id.org/dpv/owl#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix urn: <urn:semtui:> .
+
+<urn:semtui:table:119:521:column:Station> a skos:Concept,
+        odrl:Asset ;
+    rdfs:label "Table 119:521 Column: Station" ;
+    odrl:partOf <urn:semtui:table:119:521> .
+
+<urn:semtui:table:119:521:column:Timestamp> a skos:Concept,
+        odrl:Asset ;
+    rdfs:label "Table 119:521 Column: Timestamp" ;
+    odrl:partOf <urn:semtui:table:119:521> .
+
+<urn:semtui:user:1> a skos:Concept,
+        odrl:Party ;
+    rdfs:label "User 1" ;
+    odrl:partOf urn:AnyUser .
+
+dpv:Access a skos:Concept,
+        odrl:Action ;
+    rdfs:label "Access" ;
+    odrl:includedIn odrl:use .
+
+dpv:Combine a skos:Concept,
+        odrl:Action ;
+    rdfs:label "Combine" ;
+    odrl:includedIn odrl:use .
+
+dpv:DiscloseByTransmission a skos:Concept,
+        odrl:Action ;
+    rdfs:label "DiscloseByTransmission" ;
+    odrl:includedIn odrl:use .
+
+dpv:Export a skos:Concept,
+        odrl:Action ;
+    rdfs:label "Export" ;
+    odrl:includedIn odrl:use .
+
+dpv:Modify a skos:Concept,
+        odrl:Action ;
+    rdfs:label "Modify" ;
+    odrl:includedIn odrl:use .
+
+dpv:Organise a skos:Concept,
+        odrl:Action ;
+    rdfs:label "Organise" ;
+    odrl:includedIn odrl:use .
+
+dpv:Reformat a skos:Concept,
+        odrl:Action ;
+    rdfs:label "Reformat" ;
+    odrl:includedIn odrl:use .
+
+urn:AnyUser a skos:Concept,
+        odrl:Party ;
+    rdfs:label "Any User" .
+
+urn:Table a skos:Concept,
+        odrl:Asset ;
+    rdfs:label "Table" ;
+    rdfs:comment "The concept of any table in a dataset" .
+
+<urn:semtui:table:119:521> a skos:Concept,
+        odrl:Asset ;
+    rdfs:label "Table 119:521" ;
+    odrl:partOf urn:Table .
+
